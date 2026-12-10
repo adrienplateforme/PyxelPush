@@ -14,7 +14,7 @@ Votre mission : **pousser toutes les caisses sur les cibles**.
 Quand toutes les cibles ont une caisse, le niveau est gagné : appuyez sur `Entrée` pour passer au suivant.
 Après le dernier niveau, le message « Tous les niveaux sont termines ! » s'affiche.
 
-Le jeu contient **2 niveaux**. Essayez de les finir avec le moins de coups possible !
+Le jeu contient **3 niveaux**. Essayez de les finir avec le moins de coups possible !
 
 ## Les commandes
 
