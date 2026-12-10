@@ -95,6 +95,8 @@ Pour ajouter un niveau, allez à la fin du fichier et ajoutez :
 2. un commentaire `; Niveau 4` (facultatif : les lignes qui commencent par `;` sont ignorées)
 3. la carte du niveau
 
+Exemple raccourci (un vrai niveau doit faire 10 × 10 cases) :
+
 ```
 ; Niveau 4
 ##########
@@ -105,7 +107,8 @@ Pour ajouter un niveau, allez à la fin du fichier et ajoutez :
 Le jeu trouve le nouveau niveau tout seul. Conseils :
 
 - toutes les lignes d'un niveau doivent avoir **la même longueur** ;
-- gardez des niveaux de **10 × 10** cases, la taille de la fenêtre du jeu ;
+- tous les niveaux doivent avoir **la même taille que le niveau 1** (10 × 10 cases), car la fenêtre du jeu prend cette taille ;
+- chaque niveau a **un seul joueur** et **autant de caisses que de cibles** ;
 - pas de ligne vide **au milieu** d'un niveau.
 
 Symboles à utiliser :
@@ -119,3 +122,24 @@ Symboles à utiliser :
 | `.` | cible |
 | `*` | caisse sur une cible |
 | `+` | joueur sur une cible |
+
+## Si un niveau a un problème
+
+Au lancement, le jeu vérifie le fichier des niveaux (fonction `check_levels()`).
+S'il trouve un problème, il n'ouvre pas le jeu mais un **écran d'erreur** qui explique quoi corriger
+(le message est aussi écrit dans le terminal). Appuyez sur `Q` pour quitter, corrigez le fichier, puis relancez.
+
+| Problème | Message affiché |
+|---|---|
+| le fichier `levels/niveaux.txt` n'existe pas | Fichier introuvable |
+| le fichier ne contient aucun niveau | Aucun niveau dans le fichier |
+| aucun joueur, ou plusieurs joueurs | il faut un seul joueur |
+| aucune caisse | il faut au moins une caisse |
+| pas autant de caisses que de cibles | il en faut autant |
+| lignes de longueurs différentes | toutes les lignes doivent avoir la meme longueur |
+| caractère qui n'est pas dans le tableau des symboles | symbole inconnu |
+| niveau d'une autre taille que le niveau 1 | doit avoir la meme taille que le niveau 1 |
+
+Le message indique aussi **le numéro du niveau** concerné, par exemple : `Niveau 2 : il faut au moins une caisse`.
+
+> Lancez le jeu **depuis le dossier du projet** (`python main.py`) : sinon le fichier des niveaux n'est pas trouvé.

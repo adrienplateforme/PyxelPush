@@ -22,3 +22,4 @@ height = 0
 moves = 0      # nombre de coups joués dans le niveau
 best_scores = {}   # meilleurs scores, exemple : {1: 18, 2: 42}
 new_record = False # True si le dernier niveau gagné a battu le record
+error = ""         # message d'erreur sur les niveaux ("" = pas d'erreur)

@@ -1,8 +1,14 @@
 import pyxel
 import variable
 from is_won import is_won
+from draw_error import draw_error
 
 def draw():
+
+    # Problème avec les niveaux : on affiche l'écran d'erreur
+    if variable.error != "":
+        draw_error()
+        return
 
     TILE_SIZE = variable.TILE_SIZE
 
