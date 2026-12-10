@@ -1,0 +1,40 @@
+; Fichier des niveaux de PyxelPush
+; - une ligne qui commence par ; est un commentaire (ignoree)
+; - les niveaux sont separes par une ligne vide
+; - symboles : # mur, @ joueur, $ caisse, . cible, * caisse sur cible, + joueur sur cible
+
+; Niveau 1
+##########
+# #   #  #
+# #.  #  #
+#        #
+##    . ##
+#   #    #
+#  $     #
+#  @ # $ #
+#   #    #
+##########
+
+; Niveau 2
+##########
+#    #   #
+# .  #   #
+#  $   $@#
+#        #
+## ##  . #
+#  $     #
+# .   #$ #
+#     # .#
+##########
+
+; Niveau 3
+##########
+#   #    #
+# $   $  #
+#   ##@  #
+## .  .  #
+#   #  ###
+# $    . #
+#  ## $  #
+#  .     #
+##########

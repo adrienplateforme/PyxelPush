@@ -5,11 +5,12 @@
 # Dans les autres fichiers, on y accède avec : variable.nom_de_la_variable
 
 TILE_SIZE = 24
-LEVEL_FOLDER = "./levels/"
+LEVEL_FILE = "./levels/niveaux.txt"
 SCORE_FILE = "scores.txt"
 
 current_level = 1
 nb_levels = 0
+levels = []        # tous les niveaux lus dans le fichier
 game_finished = False
 
 grid = []

@@ -76,7 +76,28 @@ python main.py
 
 ## Ajouter un niveau
 
-Créez un fichier `levels/niveau2.txt` (puis `niveau3.txt`, …) avec ces symboles :
+Tous les niveaux sont dans un seul fichier : `levels/niveaux.txt`.
+
+Pour ajouter un niveau, allez à la fin du fichier et ajoutez :
+
+1. une **ligne vide** (elle sépare deux niveaux)
+2. un commentaire `; Niveau 4` (facultatif : les lignes qui commencent par `;` sont ignorées)
+3. la carte du niveau
+
+```
+; Niveau 4
+##########
+#  @ $ . #
+##########
+```
+
+Le jeu trouve le nouveau niveau tout seul. Conseils :
+
+- toutes les lignes d'un niveau doivent avoir **la même longueur** ;
+- gardez des niveaux de **10 × 10** cases, la taille de la fenêtre du jeu ;
+- pas de ligne vide **au milieu** d'un niveau.
+
+Symboles à utiliser :
 
 | Symbole | Signification |
 |---|---|

@@ -1,10 +1,9 @@
 import variable
-from level_filename import level_filename
-from read_level import read_level
 
 def load_level():
 
-    start_level = read_level(level_filename(variable.current_level))
+    # Les niveaux sont numérotés à partir de 1, la liste à partir de 0
+    start_level = variable.levels[variable.current_level - 1]
 
     variable.grid = []
     variable.boxes = []
