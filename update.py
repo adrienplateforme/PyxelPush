@@ -14,6 +14,9 @@ def update():
             pyxel.quit()
         return
 
+    if pyxel.btnp(pyxel.KEY_Q):
+        pyxel.quit()
+
     if pyxel.btnp(pyxel.KEY_UP):
         move(0, -1)
 

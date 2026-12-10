@@ -10,6 +10,7 @@ def load_level():
     variable.boxes = []
     variable.targets = []
     variable.player = None
+    variable.moves = 0
 
     variable.height = len(start_level)
     variable.width = len(start_level[0])

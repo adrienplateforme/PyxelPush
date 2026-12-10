@@ -1,0 +1,6 @@
+# Fichiers compilés par Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/

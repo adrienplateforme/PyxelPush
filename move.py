@@ -47,3 +47,4 @@ def move(dx, dy):
 
     # Déplacer le joueur
     variable.player = new_position
+    variable.moves = variable.moves + 1

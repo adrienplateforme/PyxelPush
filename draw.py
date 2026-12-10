@@ -56,10 +56,17 @@ def draw():
 
     # Afficher les informations
     pyxel.text(5, variable.height * TILE_SIZE + 5, "Fleches : bouger   R : recommencer   Q : quitter", 7)
+    pyxel.text(5, variable.height * TILE_SIZE + 15, "Coups : " + str(variable.moves), 7)
 
     # Afficher la victoire
     if is_won():
-
-        pyxel.rect(35, 55, 120, 35, 0)
-
-        pyxel.text(65, 69, "BRAVO ! GAGNE !", 10)
+        # Dernier niveau gagné : tous les niveaux sont terminés
+        if variable.current_level == variable.nb_levels:
+            pyxel.rect(20, 95, 200, 40, 0)
+            pyxel.text(56, 105, "Tous les niveaux sont termines !", 10)
+            pyxel.text(98, 120, "Q : quitter", 7)
+        # Autre niveau gagné
+        else:
+            pyxel.rect(20, 95, 200, 40, 0)
+            pyxel.text(90, 105, "BRAVO ! GAGNE !", 10)
+            pyxel.text(74, 120, "Entree : niveau suivant", 7)

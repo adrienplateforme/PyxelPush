@@ -17,3 +17,4 @@ boxes = []
 targets = []
 width = 0
 height = 0
+moves = 0      # nombre de coups joués dans le niveau
