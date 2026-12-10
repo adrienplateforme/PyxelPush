@@ -67,6 +67,9 @@ def draw():
     record = variable.best_scores.get(variable.current_level, "-")
     pyxel.text(80, variable.height * TILE_SIZE + 15, "Record : " + str(record), 7)
 
+    # Niveau actuel / nombre de niveaux, par exemple "Niveau : 1/3"
+    pyxel.text(160, variable.height * TILE_SIZE + 15, "Niveau : " + str(variable.current_level) + "/" + str(variable.nb_levels), 7)
+
     # Afficher la victoire
     if is_won():
         pyxel.rect(20, 90, 200, 50, 0)

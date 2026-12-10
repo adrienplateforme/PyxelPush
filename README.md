@@ -35,7 +35,8 @@ Le jeu contient **3 niveaux**. Essayez de les finir avec le moins de coups possi
 | Cible | petit rond rouge |
 | Mur | case grise |
 
-En bas de l'écran : le rappel des touches, le **nombre de coups** joués dans le niveau et le **record** du niveau.
+En bas de l'écran : le rappel des touches, le **nombre de coups** joués dans le niveau, le **record** du niveau
+et le **niveau en cours** sur le nombre total de niveaux (par exemple `Niveau : 1/3`).
 
 ## Les sons
 
@@ -123,23 +124,15 @@ Symboles à utiliser :
 | `*` | caisse sur une cible |
 | `+` | joueur sur une cible |
 
-## Si un niveau a un problème
+## Si le fichier des niveaux a un problème
 
 Au lancement, le jeu vérifie le fichier des niveaux (fonction `check_levels()`).
-S'il trouve un problème, il n'ouvre pas le jeu mais un **écran d'erreur** qui explique quoi corriger
-(le message est aussi écrit dans le terminal). Appuyez sur `Q` pour quitter, corrigez le fichier, puis relancez.
+S'il trouve un problème, il n'ouvre pas le jeu mais un **écran d'erreur** qui l'explique
+(le message est aussi écrit dans le terminal). Appuyez sur `Q` pour quitter, corrigez, puis relancez.
 
 | Problème | Message affiché |
 |---|---|
 | le fichier `levels/niveaux.txt` n'existe pas | Fichier introuvable |
 | le fichier ne contient aucun niveau | Aucun niveau dans le fichier |
-| aucun joueur, ou plusieurs joueurs | il faut un seul joueur |
-| aucune caisse | il faut au moins une caisse |
-| pas autant de caisses que de cibles | il en faut autant |
-| lignes de longueurs différentes | toutes les lignes doivent avoir la meme longueur |
-| caractère qui n'est pas dans le tableau des symboles | symbole inconnu |
-| niveau d'une autre taille que le niveau 1 | doit avoir la meme taille que le niveau 1 |
-
-Le message indique aussi **le numéro du niveau** concerné, par exemple : `Niveau 2 : il faut au moins une caisse`.
 
 > Lancez le jeu **depuis le dossier du projet** (`python main.py`) : sinon le fichier des niveaux n'est pas trouvé.
