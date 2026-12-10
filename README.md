@@ -41,6 +41,7 @@ En bas de l'écran : le rappel des touches, le **nombre de coups** joués dans l
 
 Quand vous gagnez un niveau avec moins de coups que votre record, le nouveau record est enregistré
 dans le fichier `scores.txt` (créé automatiquement à la première victoire).
+Le message **« Nouveau record ! »** s'affiche alors dans le cadre de victoire.
 Les records sont gardés d'une partie à l'autre.
 
 Pour remettre les records à zéro, supprimez simplement le fichier `scores.txt`.

@@ -11,6 +11,7 @@ def load_level():
     variable.targets = []
     variable.player = None
     variable.moves = 0
+    variable.new_record = False
 
     variable.height = len(start_level)
     variable.width = len(start_level[0])

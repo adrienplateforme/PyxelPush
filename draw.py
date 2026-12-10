@@ -63,13 +63,17 @@ def draw():
 
     # Afficher la victoire
     if is_won():
+        pyxel.rect(20, 90, 200, 50, 0)
+
         # Dernier niveau gagné : tous les niveaux sont terminés
         if variable.current_level == variable.nb_levels:
-            pyxel.rect(20, 95, 200, 40, 0)
-            pyxel.text(56, 105, "Tous les niveaux sont termines !", 10)
-            pyxel.text(98, 120, "Q : quitter", 7)
+            pyxel.text(56, 100, "Tous les niveaux sont termines !", 10)
+            pyxel.text(98, 124, "Q : quitter", 7)
         # Autre niveau gagné
         else:
-            pyxel.rect(20, 95, 200, 40, 0)
-            pyxel.text(90, 105, "BRAVO ! GAGNE !", 10)
-            pyxel.text(74, 120, "Entree : niveau suivant", 7)
+            pyxel.text(90, 100, "BRAVO ! GAGNE !", 10)
+            pyxel.text(74, 124, "Entree : niveau suivant", 7)
+
+        # Le score a battu le record
+        if variable.new_record:
+            pyxel.text(88, 112, "Nouveau record !", 11)

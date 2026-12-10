@@ -7,6 +7,7 @@ def save_score():
 
     if old is None or variable.moves < old:
         variable.best_scores[level] = variable.moves
+        variable.new_record = True
 
         file = open(variable.SCORE_FILE, "w")
 
