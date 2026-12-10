@@ -1,7 +1,7 @@
-import etat
+import variable
 
 def is_won():
-    for target in etat.targets:
-        if target not in etat.boxes:
+    for target in variable.targets:
+        if target not in variable.boxes:
             return False
     return True

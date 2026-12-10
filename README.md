@@ -1,1 +1,75 @@
 # PyxelPush - Sokoban en 5 jours
+
+PyxelPush est un petit jeu de réflexion en Python, réalisé avec la bibliothèque **Pyxel**.
+
+## Le jeu
+
+Vous contrôlez un personnage enfermé dans un entrepôt.
+Votre mission : **pousser toutes les caisses sur les cibles**.
+
+- On peut **pousser** une caisse, mais pas la **tirer**.
+- On ne peut pousser **qu'une caisse à la fois**.
+- Une caisse contre un mur ou une autre caisse ne bouge plus.
+
+Quand toutes les cibles ont une caisse, le niveau est gagné et on passe au suivant.
+
+## Les commandes
+
+| Touche | Action |
+|---|---|
+| ⬆️ ⬇️ ⬅️ ➡️ | se déplacer / pousser une caisse |
+| `R` | recommencer le niveau |
+| `Entrée` ou `Espace` | niveau suivant (après une victoire) |
+| `Échap` | quitter |
+
+## À l'écran
+
+| Élément | Apparence |
+|---|---|
+| Joueur | rond rose |
+| Caisse | carré orange |
+| Caisse sur une cible | carré jaune |
+| Cible | petit rond rouge |
+| Mur | case grise |
+
+## Installation
+
+Il faut **Python 3** installé sur l'ordinateur.
+
+### Sans environnement virtuel
+
+```bash
+pip install pyxel
+```
+
+### Avec un environnement virtuel (conseillé)
+
+Dans le dossier du projet :
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install pyxel
+```
+
+> Sous Windows, remplacez la 2e ligne par : `.venv\Scripts\activate`
+
+## Lancer le jeu
+
+```bash
+python main.py
+```
+
+## Ajouter un niveau
+
+Créez un fichier `levels/niveau2.txt` (puis `niveau3.txt`, …) avec ces symboles :
+
+| Symbole | Signification |
+|---|---|
+| `#` | mur |
+| espace | sol |
+| `@` | joueur |
+| `$` | caisse |
+| `.` | cible |
+| `*` | caisse sur une cible |
+| `+` | joueur sur une cible |

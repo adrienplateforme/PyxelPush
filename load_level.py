@@ -1,23 +1,23 @@
-import etat
+import variable
 from level_filename import level_filename
 from read_level import read_level
 
 def load_level():
 
-    start_level = read_level(level_filename(etat.current_level))
+    start_level = read_level(level_filename(variable.current_level))
 
-    etat.grid = []
-    etat.boxes = []
-    etat.targets = []
-    etat.player = None
+    variable.grid = []
+    variable.boxes = []
+    variable.targets = []
+    variable.player = None
 
-    etat.height = len(start_level)
-    etat.width = len(start_level[0])
+    variable.height = len(start_level)
+    variable.width = len(start_level[0])
 
-    for y in range(etat.height):
+    for y in range(variable.height):
         row = []
 
-        for x in range(etat.width):
+        for x in range(variable.width):
             symbol = start_level[y][x]
 
             if symbol == "#":
@@ -26,20 +26,20 @@ def load_level():
                 row.append(" ")
 
             if symbol == "@":
-                etat.player = [x, y]
+                variable.player = [x, y]
 
             elif symbol == "$":
-                etat.boxes.append([x, y])
+                variable.boxes.append([x, y])
 
             elif symbol == ".":
-                etat.targets.append([x, y])
+                variable.targets.append([x, y])
 
             elif symbol == "*":
-                etat.boxes.append([x, y])
-                etat.targets.append([x, y])
+                variable.boxes.append([x, y])
+                variable.targets.append([x, y])
 
             elif symbol == "+":
-                etat.player = [x, y]
-                etat.targets.append([x, y])
+                variable.player = [x, y]
+                variable.targets.append([x, y])
 
-        etat.grid.append(row)
+        variable.grid.append(row)

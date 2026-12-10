@@ -2,7 +2,7 @@
 # PARAMETRES ET ETAT DU JEU
 # -------------------------
 # Toutes les variables partagées entre les fichiers sont ici.
-# Dans les autres fichiers, on y accède avec : etat.nom_de_la_variable
+# Dans les autres fichiers, on y accède avec : variable.nom_de_la_variable
 
 TILE_SIZE = 24
 LEVEL_FOLDER = "./levels/"

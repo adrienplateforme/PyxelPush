@@ -1,16 +1,16 @@
 import pyxel
-import etat
+import variable
 from is_won import is_won
 
 def draw():
 
-    TILE_SIZE = etat.TILE_SIZE
+    TILE_SIZE = variable.TILE_SIZE
 
     pyxel.cls(1)
 
     # Dessiner la carte
-    for y in range(etat.height):
-        for x in range(etat.width):
+    for y in range(variable.height):
+        for x in range(variable.width):
 
             px = x * TILE_SIZE
             py = y * TILE_SIZE
@@ -19,14 +19,14 @@ def draw():
             pyxel.rect(px, py, TILE_SIZE, TILE_SIZE, 11)
 
             # Dessiner les murs
-            if etat.grid[y][x] == "#":
+            if variable.grid[y][x] == "#":
                 pyxel.rect(px, py, TILE_SIZE, TILE_SIZE, 5)
 
             # Dessiner les cases
             pyxel.rectb(px, py, TILE_SIZE, TILE_SIZE, 3)
 
     # Dessiner les cibles
-    for target in etat.targets:
+    for target in variable.targets:
 
         x = target[0] * TILE_SIZE
         y = target[1] * TILE_SIZE
@@ -34,12 +34,12 @@ def draw():
         pyxel.circ(x + 12, y + 12, 5, 8)
 
     # Dessiner les caisses
-    for box in etat.boxes:
+    for box in variable.boxes:
 
         x = box[0] * TILE_SIZE
         y = box[1] * TILE_SIZE
 
-        if box in etat.targets:
+        if box in variable.targets:
             color = 10
         else:
             color = 9
@@ -49,13 +49,13 @@ def draw():
         pyxel.rectb(x + 2, y + 2, 20, 20, 4)
 
     # Dessiner le joueur
-    x = etat.player[0] * TILE_SIZE
-    y = etat.player[1] * TILE_SIZE
+    x = variable.player[0] * TILE_SIZE
+    y = variable.player[1] * TILE_SIZE
 
     pyxel.circ(x + 12, y + 12, 9, 14)
 
     # Afficher les informations
-    pyxel.text(5, etat.height * TILE_SIZE + 5, "Fleches : bouger   R : recommencer   Q : quitter", 7)
+    pyxel.text(5, variable.height * TILE_SIZE + 5, "Fleches : bouger   R : recommencer   Q : quitter", 7)
 
     # Afficher la victoire
     if is_won():
