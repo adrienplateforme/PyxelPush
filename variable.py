@@ -4,22 +4,22 @@
 # Toutes les variables partagées entre les fichiers sont ici.
 # Dans les autres fichiers, on y accède avec : variable.nom_de_la_variable
 
-TILE_SIZE = 24
-LEVEL_FILE = "./levels/niveaux.txt"
-SCORE_FILE = "scores.txt"
+TILE_SIZE = 24                        # taille d'une case (pixels)
+LEVEL_FILE = "./levels/niveaux.txt"   # fichier des niveaux
+SCORE_FILE = "scores.txt"             # fichier des records
 
-current_level = 1
-nb_levels = 0
-levels = []        # tous les niveaux lus dans le fichier
-game_finished = False
+current_level = 1       # niveau en cours
+nb_levels = 0           # nombre de niveaux
+levels = []             # tous les niveaux
+game_finished = False   # tous les niveaux finis ?
 
-grid = []
-player = None
-boxes = []
-targets = []
-width = 0
-height = 0
-moves = 0      # nombre de coups joués dans le niveau
-best_scores = {}   # meilleurs scores, exemple : {1: 18, 2: 42}
-new_record = False # True si le dernier niveau gagné a battu le record
-error = ""         # message d'erreur sur les niveaux ("" = pas d'erreur)
+grid = []               # la carte (murs)
+player = None           # position du joueur [x, y]
+boxes = []              # positions des caisses
+targets = []            # positions des cibles
+width = 0               # largeur de la carte
+height = 0              # hauteur de la carte
+moves = 0               # coups joués
+best_scores = {}        # records, ex : {1: 18}
+new_record = False      # nouveau record ?
+error = ""              # message d'erreur ("" = aucune)
