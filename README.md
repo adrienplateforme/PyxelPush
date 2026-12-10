@@ -11,7 +11,10 @@ Votre mission : **pousser toutes les caisses sur les cibles**.
 - On ne peut pousser **qu'une caisse à la fois**.
 - Une caisse contre un mur ou une autre caisse ne bouge plus.
 
-Quand toutes les cibles ont une caisse, le niveau est gagné et on passe au suivant.
+Quand toutes les cibles ont une caisse, le niveau est gagné : appuyez sur `Entrée` pour passer au suivant.
+Après le dernier niveau, le message « Tous les niveaux sont termines ! » s'affiche.
+
+Le jeu contient **2 niveaux**. Essayez de les finir avec le moins de coups possible !
 
 ## Les commandes
 
@@ -20,7 +23,7 @@ Quand toutes les cibles ont une caisse, le niveau est gagné et on passe au suiv
 | ⬆️ ⬇️ ⬅️ ➡️ | se déplacer / pousser une caisse |
 | `R` | recommencer le niveau |
 | `Entrée` ou `Espace` | niveau suivant (après une victoire) |
-| `Échap` | quitter |
+| `Q` ou `Échap` | quitter (à n'importe quel moment) |
 
 ## À l'écran
 
@@ -31,6 +34,8 @@ Quand toutes les cibles ont une caisse, le niveau est gagné et on passe au suiv
 | Caisse sur une cible | carré jaune |
 | Cible | petit rond rouge |
 | Mur | case grise |
+
+En bas de l'écran : le rappel des touches et le **nombre de coups** joués dans le niveau.
 
 ## Installation
 
