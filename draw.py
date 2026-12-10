@@ -11,6 +11,7 @@ def draw():
         return
 
     TILE_SIZE = variable.TILE_SIZE
+    half = TILE_SIZE // 2      # milieu d'une case (12 si TILE_SIZE = 24)
 
     pyxel.cls(1)
 
@@ -37,7 +38,7 @@ def draw():
         x = target[0] * TILE_SIZE
         y = target[1] * TILE_SIZE
 
-        pyxel.circ(x + 12, y + 12, 5, 8)
+        pyxel.circ(x + half, y + half, half // 2 - 1, 8)     # rayon 5 pour une case de 24
 
     # Dessiner les caisses
     for box in variable.boxes:
@@ -50,15 +51,16 @@ def draw():
         else:
             color = 9
 
-        pyxel.rect(x + 2, y + 2, 20, 20, color)
+        # 2 pixels de marge de chaque côté de la case
+        pyxel.rect(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4, color)
 
-        pyxel.rectb(x + 2, y + 2, 20, 20, 4)
+        pyxel.rectb(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4, 4)
 
     # Dessiner le joueur
     x = variable.player[0] * TILE_SIZE
     y = variable.player[1] * TILE_SIZE
 
-    pyxel.circ(x + 12, y + 12, 9, 14)
+    pyxel.circ(x + half, y + half, half - 3, 14)     # rayon 9 pour une case de 24
 
     # Afficher les informations
     pyxel.text(5, variable.height * TILE_SIZE + 5, "Fleches : bouger   R : recommencer   Q : quitter", 7)
