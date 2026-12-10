@@ -58,6 +58,9 @@ def draw():
     pyxel.text(5, variable.height * TILE_SIZE + 5, "Fleches : bouger   R : recommencer   Q : quitter", 7)
     pyxel.text(5, variable.height * TILE_SIZE + 15, "Coups : " + str(variable.moves), 7)
 
+    record = variable.best_scores.get(variable.current_level, "-")
+    pyxel.text(80, variable.height * TILE_SIZE + 15, "Record : " + str(record), 7)
+
     # Afficher la victoire
     if is_won():
         # Dernier niveau gagné : tous les niveaux sont terminés

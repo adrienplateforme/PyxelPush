@@ -35,7 +35,15 @@ Le jeu contient **3 niveaux**. Essayez de les finir avec le moins de coups possi
 | Cible | petit rond rouge |
 | Mur | case grise |
 
-En bas de l'écran : le rappel des touches et le **nombre de coups** joués dans le niveau.
+En bas de l'écran : le rappel des touches, le **nombre de coups** joués dans le niveau et le **record** du niveau.
+
+## Les records
+
+Quand vous gagnez un niveau avec moins de coups que votre record, le nouveau record est enregistré
+dans le fichier `scores.txt` (créé automatiquement à la première victoire).
+Les records sont gardés d'une partie à l'autre.
+
+Pour remettre les records à zéro, supprimez simplement le fichier `scores.txt`.
 
 ## Installation
 

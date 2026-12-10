@@ -1,4 +1,6 @@
 import variable
+from is_won import is_won
+from save_score import save_score
 
 def move(dx, dy):
 
@@ -48,3 +50,7 @@ def move(dx, dy):
     # Déplacer le joueur
     variable.player = new_position
     variable.moves = variable.moves + 1
+
+    # Niveau gagné : on enregistre le score
+    if is_won():
+        save_score()

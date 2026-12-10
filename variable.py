@@ -6,6 +6,7 @@
 
 TILE_SIZE = 24
 LEVEL_FOLDER = "./levels/"
+SCORE_FILE = "scores.txt"
 
 current_level = 1
 nb_levels = 0
@@ -18,3 +19,4 @@ targets = []
 width = 0
 height = 0
 moves = 0      # nombre de coups joués dans le niveau
+best_scores = {}   # meilleurs scores, exemple : {1: 18, 2: 42}
