@@ -7,6 +7,7 @@ import variable
 from read_levels import read_levels
 from load_level import load_level
 from load_scores import load_scores
+from load_sounds import load_sounds
 from update import update
 from draw import draw
 
@@ -21,4 +22,5 @@ if __name__ == "__main__":
     else:
         load_level()
         pyxel.init(variable.width * variable.TILE_SIZE, variable.height * variable.TILE_SIZE + 25, title="Pyxel Push")
+        load_sounds()
         pyxel.run(update, draw)

@@ -37,6 +37,17 @@ Le jeu contient **3 niveaux**. Essayez de les finir avec le moins de coups possi
 
 En bas de l'écran : le rappel des touches, le **nombre de coups** joués dans le niveau et le **record** du niveau.
 
+## Les sons
+
+| Moment | Son |
+|---|---|
+| un pas | petit son doux |
+| pousser une caisse | bruit sourd |
+| une caisse arrive sur une cible | deux notes qui montent |
+| niveau gagné | petite mélodie de victoire |
+
+Les sons sont créés dans `load_sounds.py` avec l'éditeur de sons de Pyxel (notes, instruments, volumes).
+
 ## Les records
 
 Quand vous gagnez un niveau avec moins de coups que votre record, le nouveau record est enregistré
