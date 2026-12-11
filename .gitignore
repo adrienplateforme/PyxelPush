@@ -1,0 +1,9 @@
+# Fichiers compilés par Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+
+# Meilleurs scores du joueur
+scores.txt
